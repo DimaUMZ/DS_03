@@ -1,0 +1,13 @@
+         469761 function calls (467290 primitive calls) in 1.410 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1600 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    1.410    1.410 /home/fossowlo/DS_Bootcamp.Day03.ID_886513-1/src/ex04/./financial_enhanced.py:52(main)
+        1    0.000    0.000    1.410    1.410 /home/fossowlo/DS_Bootcamp.Day03.ID_886513-1/src/ex04/./financial_enhanced.py:16(parserim)
+        1    0.000    0.000    1.119    1.119 /home/fossowlo/3_day/ex00/fossowlo/lib/python3.12/site-packages/httpx/_client.py:1036(get)
+        1    0.000    0.000    1.119    1.119 /home/fossowlo/3_day/ex00/fossowlo/lib/python3.12/site-packages/httpx/_client.py:771(request)
+        1    0.000    0.000    1.118    1.118 /home/fossowlo/3_day/ex00/fossowlo/lib/python3.12/site-packages/httpx/_client.py:879(send)
+
+
