@@ -51,14 +51,14 @@ class Parser_BS:
 
 def main():
     if len(argv) != 3:
-        print("Usage: script.py <ticker> <table_field>")
-        exit(1)
+        print("Usage: financial_enhanced.py <ticker> <table_field>")
+        exit()
     try:
         parser = Parser_BS(argv[1], argv[2].title())
         print(parser.parserim())
     except Exception as e:
         print(f"Error: {e}")
-        exit(1)
+        exit()
 
 if __name__ == "__main__":
     profiler = cProfile.Profile()
